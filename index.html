@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/main.css" />
+    <link
+      rel="stylesheet"
+      href="./icon/fontawesome-free-6.7.2-web/css/all.min.css"
+    />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="menu-md">
+          <nav>
+            <ul>
+              <li>
+                <a href="#">
+                  <i class="fa-brands fa-apple"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#">Store</a>
+              </li>
+              <li>
+                <a href="#">Mac</a>
+              </li>
+              <li>
+                <a href="#">iPad</a>
+              </li>
+              <li>
+                <a href="#">iPhone</a>
+              </li>
+              <li>
+                <a href="#">Watch</a>
+              </li>
+              <li>
+                <a href="#">Vision</a>
+              </li>
+              <li>
+                <a href="#">AirPods</a>
+              </li>
+              <li>
+                <a href="#">TV & Home</a>
+              </li>
+              <li>
+                <a href="#">Entertainment</a>
+              </li>
+              <li>
+                <a href="#">Accessories</a>
+              </li>
+              <li>
+                <a href="#">Support</a>
+              </li>
+              <li>
+                <a href="#">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <i class="fa-solid fa-bag-shopping"></i>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="menu-xs">
+          <div class="apple">
+            <a href="#">
+              <i class="fa-brands fa-apple"></i>
+            </a>
+          </div>
+          <div class="empty"></div>
+          <div class="icons">
+            <a href="#">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </a>
+
+            <a href="#">
+              <i class="fa-solid fa-bag-shopping"></i>
+            </a>
+
+            <a href="#" id="bar">
+              <i class="fa-solid fa-bars"></i>
+              <div class="smenu"></div>
+            </a>
+          </div>
+        </div>
+      </header>
+    </main>
+
+    <script>
+      let bar = document.querySelector("a#bar");
+
+      let smenu = document.querySelector("a#bar>div.smenu");
+
+      let karim = true;
+
+      bar.addEventListener("click", function () {
+        if (karim == true) {
+          smenu.style.height = "100vh";
+          karim = false;
+        } else {
+          smenu.style.height = "0";
+          karim = true;
+        }
+      });
+    </script>
+  </body>
+</html>
